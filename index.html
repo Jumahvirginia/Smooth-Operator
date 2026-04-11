@@ -1,13 +1,67 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Google AI Studio App</title>
+    <title>SMOOTH OPERATOR | The Art of Flirtation</title>
+    <link rel="stylesheet" href="/src/index.css" />
+    <script src="https://unpkg.com/feather-icons"></script>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div class="app-container">
+      <header>
+        <div class="badge-top">
+          <i data-feather="zap"></i>
+          <span>AI-Powered Charm</span>
+        </div>
+        <h1>Smooth Operator</h1>
+        <p class="subtitle">Select your vibe, pick a topic, and let the AI handle the rest.</p>
+      </header>
+
+      <div class="card">
+        <div class="form-group">
+          <label>The Inspiration</label>
+          <input id="topic-input" type="text" placeholder="e.g., 'A rainy library'..." />
+        </div>
+
+        <div class="form-group">
+          <label>Choose Your Vibe</label>
+          <div id="vibe-select" class="vibe-grid">
+            <button data-vibe="A" class="vibe-btn active">
+              <i data-feather="zap"></i>
+              <span>Smooth Criminal</span>
+            </button>
+            <button data-vibe="B" class="vibe-btn">
+              <i data-feather="cpu"></i>
+              <span>Nerd</span>
+            </button>
+            <button data-vibe="C" class="vibe-btn">
+              <i data-feather="heart"></i>
+              <span>Wholesome</span>
+            </button>
+            <button data-vibe="D" class="vibe-btn">
+              <i data-feather="smile"></i>
+              <span>Awkward & Cute</span>
+            </button>
+          </div>
+        </div>
+
+        <button id="generate-btn" class="generate-btn">
+          <span>Craft Smoothness</span>
+          <i data-feather="arrow-right"></i>
+        </button>
+      </div>
+
+      <div id="result-container"></div>
+
+      <div class="history-section">
+        <div class="history-header">
+          <label>Recent History</label>
+          <button id="clear-history-btn" class="clear-btn">Clear Records</button>
+        </div>
+        <div id="history-items"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
-
